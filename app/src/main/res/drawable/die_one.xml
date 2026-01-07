@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@drawable/one_off" />
+    <item android:state_checked="false" android:drawable="@drawable/one"/>
+</selector>
+
+<!--A selector is a special XML file that tells the system: When the view ( ToggleButton) is in a certain state , show this image -->
+<!--If this toggleButton is checked use one_off  otherwise use one.png-->

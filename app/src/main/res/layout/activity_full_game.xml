@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FullGameActivity">
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+
+        android:text="Yahtzee!"
+        android:textSize="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.055"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ToggleButton
+        android:id="@+id/die_one"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="64dp"
+        android:background="@drawable/die_five"
+        android:textOff=""
+        android:textOn=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ToggleButton
+        android:id="@+id/die_two"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="64dp"
+        android:background="@drawable/die_one"
+        android:textOff=""
+        android:textOn=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/die_one"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ToggleButton
+        android:id="@+id/die_three"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="64dp"
+        android:background="@drawable/die_two"
+        android:textOff=""
+        android:textOn=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/die_two"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ToggleButton
+        android:id="@+id/die_four"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:background="@drawable/die_six"
+        android:layout_marginTop="128dp"
+        android:textOff=""
+        android:textOn=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ToggleButton
+        android:id="@+id/die_five"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="128dp"
+        android:background="@drawable/die_one"
+        android:textOff=""
+        android:textOn=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/die_four"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/rollButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="144dp"
+        android:text="Roll all Dice"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/die_five"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/scoreTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="200dp"
+        android:text="Score ="
+        android:textSize="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="200dp"
+        android:text="0"
+        android:textSize="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.305"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <RadioGroup
+        android:id="@+id/firstOptionRadioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="120dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintTop_toTopOf="parent">
+        <RadioButton
+            android:id="@+id/ones"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ones"
+            android:textSize="18dp" />
+        <RadioButton
+            android:id="@+id/twos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Twos"
+            android:textSize="18dp" />
+        <RadioButton
+            android:id="@+id/threes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Threes"
+            android:textSize="18dp" />
+        <RadioButton
+            android:id="@+id/fours"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fours"
+            android:textSize="18dp" />
+        <RadioButton
+            android:id="@+id/fives"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fives"
+            android:textSize="18dp" />
+        <RadioButton
+            android:id="@+id/sixes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sixes"
+            android:textSize="18dp" />
+
+
+
+    </RadioGroup>
+
+    <RadioGroup
+        android:id="@+id/secondOptionRadioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.936"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.589">
+
+        <RadioButton
+            android:id="@+id/chance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chance"
+            android:textSize="18dp" />
+
+        <RadioButton
+            android:id="@+id/threeOfaKind"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Three of a Kind"
+            android:textSize="18dp" />
+
+        <RadioButton
+            android:id="@+id/fourOfKind"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Four of a Kind"
+            android:textSize="18dp" />
+
+        <RadioButton
+            android:id="@+id/fullHouse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Full House"
+            android:textSize="18dp" />
+
+        <RadioButton
+            android:id="@+id/smallStraight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Small Straight"
+            android:textSize="18dp" />
+
+        <RadioButton
+            android:id="@+id/largeStraight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Large Straight"
+            android:textSize="18dp" />
+
+        <RadioButton
+            android:id="@+id/yahtzee"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yahtzee!!"
+            android:textSize="18dp" />
+
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/scoreButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:text="Choose and add 0 Points"
+        android:textSize="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.976" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
